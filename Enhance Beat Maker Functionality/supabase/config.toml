@@ -1,0 +1,3 @@
+# Project ref for linking (Dashboard → Settings → General).
+# Used by: supabase link, supabase functions deploy
+project_id = "tysfvfuaeuxkvmlvhdtq"
